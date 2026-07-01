@@ -1,0 +1,16 @@
+[
+  {
+    "code": "DISKON20",
+    "type": "percent",
+    "value": 20,
+    "active": true,
+    "used": 0
+  },
+  {
+    "code": "GRATIS5K",
+    "type": "fixed",
+    "value": 5000,
+    "active": true,
+    "used": 0
+  }
+]
